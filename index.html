@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090e18">
+<title>CODM CODE HUB | کدهای کالاف موبایل</title>
+<style>
+:root{--bg:#090e18;--panel:#111a29;--panel2:#0e1624;--line:#25334a;--text:#eaf1ff;--muted:#9aabc4;--lime:#b7f34a;--cyan:#51d8f4;--red:#ff667c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#15253c 0,transparent 42%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+.wrap{max-width:1050px;margin:auto;padding:20px 16px 56px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0 24px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.5px}.logo{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--lime),#64c8e8);color:#08101b;font-weight:1000;font-size:19px;box-shadow:0 0 22px #b7f34a30}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:1.6px;font-weight:600}.pill{border:1px solid #40526b;background:#101b2a;color:var(--cyan);border-radius:100px;padding:7px 12px;font-size:12px}
+.hero{border:1px solid #34445a;border-radius:24px;padding:27px;background:linear-gradient(130deg,#17263b,#0d1421 70%);position:relative;overflow:hidden}.hero:after{content:"CODM";position:absolute;left:-18px;bottom:-38px;font-size:100px;font-weight:1000;color:#ffffff06;letter-spacing:-7px;pointer-events:none}.eyebrow{color:var(--lime);font-size:12px;font-weight:800;letter-spacing:1.4px}.hero h1{font-size:clamp(26px,5vw,43px);margin:9px 0 8px;line-height:1.2}.hero p{color:var(--muted);margin:0;max-width:650px;line-height:1.9}.heroBtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+button,a.btn{border:0;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 15px;border-radius:12px;font-weight:800;font-family:inherit;transition:.18s}.primary{background:var(--lime);color:#0a111c}.secondary{background:#19283b;border:1px solid #344963!important;color:var(--text)}button:hover,a.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:17px 0}.stat{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:14px}.stat b{font-size:22px;display:block}.stat span{color:var(--muted);font-size:12px}
+.sectionHead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:25px 0 12px}.sectionHead h2{margin:0;font-size:19px}.sectionHead small{color:var(--muted)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:12px}.search{flex:1;min-width:170px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--text);font:inherit;outline:none}.search:focus{border-color:var(--cyan)}.filter{background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:10px;padding:9px 12px;font:inherit;cursor:pointer}.filter.active{border-color:var(--lime);color:var(--lime)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.codecard{background:linear-gradient(150deg,var(--panel),#0d1420);border:1px solid var(--line);border-radius:17px;padding:16px}.codeTop{display:flex;justify-content:space-between;align-items:center;gap:8px}.status{font-size:11px;border-radius:99px;padding:5px 9px;background:#223629;color:var(--lime)}.status.pending{background:#293044;color:#aab8cf}.status.expired{background:#3a202a;color:var(--red)}.code{font-size:21px;font-weight:900;letter-spacing:1px;direction:ltr;text-align:left;overflow-wrap:anywhere;margin:13px 0 9px}.reward{color:var(--muted);font-size:13px;line-height:1.8}.meta{display:flex;flex-wrap:wrap;gap:8px;color:#7f91ab;font-size:11px;margin-top:10px}.actions{display:flex;gap:8px;margin-top:14px}.actions button{flex:1;padding:9px 10px}.empty{grid-column:1/-1;text-align:center;border:1px dashed #35445a;background:#0d1522;border-radius:17px;padding:30px;color:var(--muted);line-height:1.9}.empty strong{display:block;color:var(--text);font-size:17px;margin-bottom:6px}
+.note{border:1px solid #3c4657;background:#111a27;padding:13px 15px;border-radius:14px;color:var(--muted);font-size:12px;line-height:1.9;margin-top:15px}.note strong{color:var(--text)}.redemption{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#111a29;border:1px solid var(--line);padding:14px;border-radius:15px}.redemption div{font-size:13px}.redemption small{display:block;color:var(--muted);margin-top:4px}
+details.admin{margin-top:25px;background:var(--panel2);border:1px solid var(--line);border-radius:16px;overflow:hidden}details.admin summary{cursor:pointer;padding:15px;font-weight:800}form{padding:0 15px 15px;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}form input,form select,form textarea{background:#09111c;border:1px solid var(--line);border-radius:10px;padding:11px;color:var(--text);font:inherit;min-width:0}form textarea{grid-column:1/-1;min-height:70px}form .full{grid-column:1/-1}
+footer{text-align:center;color:#6e8099;font-size:11px;margin-top:26px}
+@media(max-width:620px){.cards{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:11px}.stat b{font-size:19px}.hero{padding:22px 18px}.redemption{align-items:flex-start;flex-direction:column}form{grid-template-columns:1fr}form textarea,form .full{grid-column:auto}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand"><div class="logo">C</div><div>CODM CODE HUB<small>GLOBAL REDEEM TRACKER</small></div></div>
+  <div class="pill">🌍 GLOBAL ONLY</div>
+</header>
+<section class="hero">
+  <div class="eyebrow">REDEEM CODE TRACKER</div>
+  <h1>کدهای جدید کالاف موبایل</h1>
+  <p>کدهای نسخه Global را دنبال کن؛ کدها فقط وقتی با منبع معتبر ثبت شوند اینجا نمایش داده می‌شوند. کپی سریع و بررسی وضعیت.</p>
+  <div class="heroBtns">
+    <a class="btn primary" href="https://www.callofduty.com/redemption" target="_blank" rel="noopener">صفحه رسمی ریدیم ↗</a>
+    <button class="secondary" onclick="document.getElementById('codes').scrollIntoView({behavior:'smooth'})">دیدن کدها ↓</button>
+  </div>
+</section>
+<div class="stats">
+  <div class="stat"><b id="activeCount">۰</b><span>کد ثبت‌شده</span></div>
+  <div class="stat"><b id="freshCount">۰</b><span>جدید (۲۴ ساعت)</span></div>
+  <div class="stat"><b id="updatedAt">—</b><span>آخرین بروزرسانی</span></div>
+</div>
+<section id="codes">
+<div class="sectionHead"><h2>📦 کدهای ریدیم</h2><small id="resultText">فعلاً کدی ثبت نشده</small></div>
+<div class="filters">
+<input class="search" id="search" placeholder="جستجوی کد یا جایزه..." oninput="render()">
+<button class="filter active" data-filter="all" onclick="setFilter('all',this)">همه</button>
+<button class="filter" data-filter="active" onclick="setFilter('active',this)">فعال</button>
+<button class="filter" data-filter="expired" onclick="setFilter('expired',this)">منقضی</button>
+</div>
+<div class="cards" id="cardList"></div>
+</section>
+<div class="redemption">
+<div><strong>صفحه رسمی دریافت جایزه</strong><small>کدها را فقط در سایت رسمی وارد کن؛ اطلاعات ورود اکانتت را در سایت‌های دیگر نده.</small></div>
+<a class="btn secondary" href="https://www.callofduty.com/redemption" target="_blank" rel="noopener">باز کردن صفحه ریدیم</a>
+</div>
+<div class="note"><strong>یادآوری:</strong> این نسخه یک سایت مستقل و محلی است. کدهای نمونه‌ای در آن قرار نداده‌ایم. وضعیت «فعال» به معنی گزارش معتبر است و تضمین پذیرش کد روی همه اکانت‌ها نیست. کدهای Global و Garena جدا هستند.</div>
+<div class="note"><strong>انتشار آنلاین:</strong> این نسخه کدها را از فایل data/codes.json می‌خواند. کد جدید باید با منبع معتبر ثبت و در فایل داده به‌روزرسانی شود؛ در این بسته کد نمونه یا جعلی قرار نداده‌ایم.</div>
+<footer>CODM CODE HUB • نسخه آماده انتشار آنلاین • فهرست کدها از data/codes.json بارگذاری می‌شود.</footer>
+</div>
+<script>
+let codes=[];
+let filter='all';
+const faNum=n=>Number(n).toLocaleString('fa-IR');
+function setFilter(f,el){filter=f;document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));el.classList.add('active');render()}
+function escapeHTML(s){return String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
+function copyCode(v){navigator.clipboard.writeText(decodeURIComponent(v)).then(()=>alert('کد کپی شد!')).catch(()=>alert('کپی نشد؛ کد را دستی انتخاب کن.'))}
+function render(){
+ const q=document.getElementById('search').value.trim().toLowerCase();
+ let list=codes.filter(c=>(filter==='all'||c.status===filter)&&(!q||(c.code+c.reward+c.notes).toLowerCase().includes(q)));
+ document.getElementById('activeCount').textContent=faNum(codes.filter(c=>c.status==='active').length);
+ const cutoff=Date.now()-24*60*60*1000;
+ document.getElementById('freshCount').textContent=faNum(codes.filter(c=>c.publishedAt&&new Date(c.publishedAt).getTime()>=cutoff).length);
+ document.getElementById('updatedAt').textContent=codes.length?new Date().toLocaleTimeString('fa-IR',{hour:'2-digit',minute:'2-digit'}):'—';
+ document.getElementById('resultText').textContent=list.length?`${faNum(list.length)} مورد`:'فعلاً کدی ثبت نشده';
+ const root=document.getElementById('cardList');
+ if(!list.length){root.innerHTML='<div class="empty"><strong>هنوز کد معتبر و منبع‌دار ثبت نشده</strong>به محض اضافه شدن کد، اینجا نمایش داده می‌شود. از کدهای بدون منبع استفاده نکن.</div>';return}
+ root.innerHTML=list.map(c=>`<article class="codecard">
+ <div class="codeTop"><span class="status ${c.status==='pending'?'pending':c.status==='expired'?'expired':''}">${c.status==='active'?'فعال / گزارش‌شده':c.status==='pending'?'در انتظار بررسی':'منقضی'}</span><span class="meta">${escapeHTML(c.region||'Global')}</span></div>
+ <div class="code">${escapeHTML(c.code)}</div><div class="reward">🎁 ${escapeHTML(c.reward||'جایزه اعلام نشده')}</div>
+ <div class="meta"><span>📅 ${escapeHTML(c.publishedAt||'تاریخ نامشخص')}</span>${c.notes?`<span>ℹ️ ${escapeHTML(c.notes)}</span>`:''}</div>
+ <div class="actions"><button class="primary" onclick="copyCode('${encodeURIComponent(c.code)}')">📋 کپی کد</button>${c.source?`<a class="btn secondary" href="${escapeHTML(c.source)}" target="_blank" rel="noopener">منبع ↗</a>`:''}</div>
+ </article>`).join('');
+}
+fetch('./data/codes.json').then(r=>r.ok?r.json():[]).then(data=>{codes=Array.isArray(data)?data:[];render()}).catch(()=>{codes=[];render()});
+</script>
+</body>
+</html>
